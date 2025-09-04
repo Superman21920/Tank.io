@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Space Ship 2</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div id="lobby-container">
+        <h1>Space Ship 2</h1>
+        <div id="lobby-actions">
+            <input type="text" id="lobby-id-input" placeholder="Enter Lobby ID">
+            <button id="join-lobby-btn">Join Lobby</button>
+            <button id="create-lobby-btn">Create Lobby</button>
+        </div>
+        <div id="players-list"></div>
+        <button id="ready-btn">Ready</button>
+        <div id="countdown-timer"></div>
+    </div>
+
+    <div id="chat-container">
+        <ul id="messages"></ul>
+        <form id="chat-form" action="">
+            <input id="chat-input" autocomplete="off" /><button>Send</button>
+        </form>
+    </div>
+
+    <div id="game-container" style="display: none;">
+        <canvas id="game-canvas"></canvas>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js"></script>
+</body>
+</html>

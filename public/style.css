@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#lobby-container, #chat-container, #game-container {
+    border: 2px solid #fff;
+    padding: 20px;
+    margin: 10px;
+}
+
+#lobby-container {
+    width: 300px;
+}
+
+#chat-container {
+    width: 400px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+#messages {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+#chat-form {
+    display: flex;
+}
+
+#chat-input {
+    flex-grow: 1;
+}
+
+#game-canvas {
+    border: 1px solid #fff;
+}
